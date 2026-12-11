@@ -1,0 +1,508 @@
+{
+  "version": "1.2.0",
+  "meta": {
+    "title": "从此东坡 · 黄州千年一张图",
+    "dataNote": "湖面范围依据黄冈市官方划界公示（东经114°53′07″—114°55′18″，北纬30°25′47″—30°27′39″，水面3.22平方公里）示意绘制；东坡赤壁坐标引自维基导游；其余苏轼足迹方位为示意。公园十二景名称引自黄冈市人民政府官网，点位按景区报道方位示意排布。夜游场景沿湖示意排布，游船环线集中示意于纽宾凯·伍舍酒店前湖域；配图来自公开报道与社交平台截图，仅作演示。",
+    "coordinateSystem": "CGCS2000 / EPSG:4490",
+    "configSource": "public/config/dongpo-scenes.json"
+  },
+  "camera": {
+    "center": [114.8922, 30.446],
+    "height": 9600,
+    "pitch": -89.5
+  },
+  "basemaps": [
+    { "id": "img", "label": "影像底图" },
+    { "id": "vec", "label": "矢量底图" }
+  ],
+  "layerTree": [
+    {
+      "id": "group-night",
+      "label": "今夜 · 遗爱湖夜游",
+      "hint": "从此东坡 · 八大场景",
+      "children": [
+        {
+          "id": "scene-huisong",
+          "label": "梦回大宋",
+          "type": "point",
+          "color": "#e8b04a",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-huisong.jpg",
+          "coordinates": [[114.899, 30.4458]],
+          "props": [
+            ["身份", "才子苏轼"],
+            ["诗词", "休对故人思故国，且将新火试新茶。诗酒趁年华"],
+            ["出处", "《望江南·超然台作》"],
+            ["场景", "船离码头，宋韵市集与宫灯把湖岸点亮，「遇见黄州，从此东坡」的牌楼下，开场穿越"]
+          ]
+        },
+        {
+          "id": "scene-fushu",
+          "label": "腹有诗书",
+          "type": "point",
+          "color": "#e8b04a",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-fushu.jpg",
+          "coordinates": [[114.9012, 30.4466]],
+          "props": [
+            ["身份", "才子苏轼"],
+            ["诗词", "粗缯大布裹生涯，腹有诗书气自华"],
+            ["出处", "《和董传留别》"],
+            ["场景", "宫灯塔上字灯笼次第亮起，粗缯大布掩不住的光，讲少年才名与自信"]
+          ]
+        },
+        {
+          "id": "scene-wutai",
+          "label": "乌台诗案",
+          "type": "point",
+          "color": "#d95f3b",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-wutai.jpg",
+          "coordinates": [[114.9038, 30.4464]],
+          "props": [
+            ["身份", "至暗时刻"],
+            ["诗词", "是处青山可埋骨，他年夜雨独伤神"],
+            ["出处", "《狱中寄子由》"],
+            ["场景", "22米巨型机械卷轴在湖面展开，红色光影重现御史台狱；案起汴京，一纸诏书把他扔到了黄州"]
+          ]
+        },
+        {
+          "id": "scene-shazhou",
+          "label": "寂寞沙洲",
+          "type": "point",
+          "color": "#e8b04a",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-shazhou.jpg",
+          "coordinates": [[114.9044, 30.4452]],
+          "props": [
+            ["身份", "惊魂未定"],
+            ["诗词", "拣尽寒枝不肯栖，寂寞沙洲冷"],
+            ["出处", "《卜算子·黄州定慧院寓居作》"],
+            ["场景", "湖心那棵发光的树，栖满孤鸿。初到黄州寓居定慧院，孤鸿不肯栖枝，写的是他自己"]
+          ]
+        },
+        {
+          "id": "scene-chengtian",
+          "label": "承天夜游",
+          "type": "point",
+          "color": "#8fb8d8",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-chengtian.jpg",
+          "coordinates": [[114.9044, 30.4438]],
+          "props": [
+            ["身份", "东坡居士"],
+            ["诗词", "庭下如积水空明，水中藻荇交横，盖竹柏影也"],
+            ["出处", "《记承天寺夜游》"],
+            ["场景", "月光如水，水如月光。元丰六年十月十二日夜，找到还没睡的张怀民。85个字，月光救了一个人"]
+          ]
+        },
+        {
+          "id": "scene-chibi",
+          "label": "赤壁怀古",
+          "type": "point",
+          "color": "#d95f3b",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-chibi.jpg",
+          "coordinates": [[114.9022, 30.4438]],
+          "props": [
+            ["身份", "东坡居士"],
+            ["诗词", "大江东去，浪淘尽，千古风流人物"],
+            ["出处", "《念奴娇·赤壁怀古》"],
+            ["场景", "全场高潮，千架无人机拼出大江东去，打铁花落进湖里，仿古战船破水而出"]
+          ]
+        },
+        {
+          "id": "scene-yanyu",
+          "label": "一蓑烟雨",
+          "type": "point",
+          "color": "#7fae8f",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-yanyu.jpg",
+          "coordinates": [[114.8998, 30.4436]],
+          "props": [
+            ["身份", "东坡居士 → 坡仙"],
+            ["诗词", "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生"],
+            ["出处", "《定风波·莫听穿林打叶声》"],
+            ["场景", "雾幕竹林光廊。1082年沙湖道中那场雨，同行皆狼狈，余独不觉。遗爱湖十二景中本就有「一蓑烟雨」"]
+          ]
+        },
+        {
+          "id": "scene-chanjuan",
+          "label": "千里婵娟",
+          "type": "point",
+          "color": "#efe6cf",
+          "role": "scene",
+          "defaultEnabled": true,
+          "image": "images/scene-chanjuan.png",
+          "coordinates": [[114.8988, 30.4444]],
+          "props": [
+            ["身份", "坡仙"],
+            ["诗词", "但愿人长久，千里共婵娟"],
+            ["出处", "《水调歌头·明月几时有》"],
+            ["场景", "收尾。湖面升起巨型明月，词写于七年前的密州中秋，今夜还于黄州湖上。月亮升起来，全场安静"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-song",
+      "label": "北宋 · 苏轼的黄州",
+      "hint": "1080—1084 足迹",
+      "children": [
+        {
+          "id": "fp-dinghui",
+          "label": "定慧院",
+          "type": "point",
+          "color": "#d9cfb4",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1080, 1080],
+          "coordinates": [[114.8745, 30.4505]],
+          "props": [
+            ["年份", "1080年春"],
+            ["事件", "二月初一抵黄州，寓居定慧院，惊魂未定，写《卜算子》"],
+            ["今地", "今城区定花院一带（示意）"]
+          ]
+        },
+        {
+          "id": "fp-linhao",
+          "label": "临皋亭",
+          "type": "point",
+          "color": "#d9cfb4",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1080, 1084],
+          "coordinates": [[114.8815, 30.4435]],
+          "props": [
+            ["年份", "1080—1084"],
+            ["事件", "迁居长江边的小屋，一家老小住在这里，《赤壁赋》多成于此"],
+            ["今地", "今青砖湖社区薅儿咀一带（示意）"]
+          ]
+        },
+        {
+          "id": "fp-hanshi",
+          "label": "寒食帖",
+          "type": "point",
+          "color": "#c9924e",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1082, 1082],
+          "coordinates": [[114.8845, 30.4462]],
+          "props": [
+            ["年份", "1082年寒食"],
+            ["事件", "「自我来黄州，已过三寒食」，元丰五年寒食写二首，苏字第一行书，天下第三行书"],
+            ["今地", "一蓑烟雨景区建有「寒食林」碑林（示意）"]
+          ]
+        },
+        {
+          "id": "fp-xueting",
+          "label": "东坡雪堂",
+          "type": "point",
+          "color": "#d9cfb4",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1081, 1082],
+          "coordinates": [[114.8805, 30.4525]],
+          "props": [
+            ["年份", "1081—1082"],
+            ["事件", "躬耕城东坡地，大雪中筑雪堂，四壁绘雪，自号东坡居士"],
+            ["今地", "今黄州中学与黄冈日报社之间山坡（示意）"]
+          ]
+        },
+        {
+          "id": "fp-anguo",
+          "label": "安国寺",
+          "type": "point",
+          "color": "#d9cfb4",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1080, 1084],
+          "coordinates": [[114.88, 30.435]],
+          "props": [
+            ["年份", "1080—1084"],
+            ["事件", "间一二日辄往，焚香默坐，深自省察，写《安国寺记》"],
+            ["今地", "城区古寺尚存，千年银杏、古井在（示意）"]
+          ]
+        },
+        {
+          "id": "fp-chengtian",
+          "label": "承天寺",
+          "type": "point",
+          "color": "#d9cfb4",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1083, 1083],
+          "coordinates": [[114.877, 30.446]],
+          "props": [
+            ["年份", "1083年"],
+            ["事件", "张怀民谪居于此，十月十二日夜，两人步于中庭"],
+            ["今地", "《记承天寺夜游》发生地（示意）"]
+          ]
+        },
+        {
+          "id": "fp-chibi",
+          "label": "东坡赤壁",
+          "type": "point",
+          "color": "#d9cfb4",
+          "role": "footprint",
+          "defaultEnabled": false,
+          "year": [1082, 1082],
+          "coordinates": [[114.8628, 30.4572]],
+          "props": [
+            ["年份", "1082年"],
+            ["事件", "赤鼻矶下泛舟江上，七月、十月两游赤壁，一词二赋，黄州巅峰"],
+            ["今地", "黄州区公园路11号，今4A景区（坐标引自维基导游）"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-park",
+      "label": "今日公园 · 十二景",
+      "hint": "实景地名 · 取意东坡诗文",
+      "children": [
+        {
+          "id": "park-qingfeng",
+          "label": "遗爱清风",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.8885, 30.4548]],
+          "props": [
+            ["出典", "《遗爱亭记》——纪念太守徐君猷，「去而人思之，此之为遗爱」"],
+            ["景观", "主景区，遗爱亭建于此，公园最高点；苏东坡纪念馆亦在此（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-chunxiao",
+          "label": "临皋春晓",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9182, 30.4488]],
+          "props": [
+            ["出典", "《西江月》「解鞍欹枕绿杨桥，杜宇一声春晓」"],
+            ["景观", "湖畔高地市民文化广场，三面环水，春暖花开时鸟语花香（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-wenjia",
+          "label": "东坡问稼",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.8923, 30.4338]],
+          "props": [
+            ["出典", "《东坡八首》——垦东坡之荒，种稻植桑，「垦辟之劳，筋力殆尽」"],
+            ["景观", "茶园、海棠园、百草园、五谷园等植物园群，再现躬耕东坡（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-yanyu",
+          "label": "一蓑烟雨",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.8962, 30.4512]],
+          "props": [
+            ["出典", "《定风波》「一蓑烟雨任平生」"],
+            ["景观", "伸入湖心的半岛，烟雨濛濛；建有「寒食林」碑林、芸香阁、快哉风（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-qindao",
+          "label": "琴岛望月",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9048, 30.4482]],
+          "props": [
+            ["出典", "《赤壁赋》「月出于东山之上，徘徊于斗牛之间」，亦应「千里共婵娟」"],
+            ["景观", "湖中小岛形似提琴，月光湖光交相辉映（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-hongmei",
+          "label": "红梅傲雪",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.8995, 30.4572]],
+          "props": [
+            ["出典", "《红梅三首》「故作小红桃杏色，尚余孤瘦雪霜姿」"],
+            ["景观", "广种红梅，并建黄冈名人园（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-youlan",
+          "label": "幽兰芳径",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9155, 30.4435]],
+          "props": [
+            ["出典", "《浣溪沙》「山下兰芽短浸溪，松间沙路净无泥」"],
+            ["景观", "岛上以各色兰草为景，芳径通幽（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-jiangliu",
+          "label": "江柳摇村",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.8868, 30.4452]],
+          "props": [
+            ["出典", "江城柳色，村居意境——黄州城外江岸多柳"],
+            ["景观", "成片柳树林与仿古村落（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-heixiang",
+          "label": "水韵荷香",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9018, 30.4318]],
+          "props": [
+            ["出典", "水泽荷风意象，夏日湖塘纳凉之境"],
+            ["景观", "南岸荷塘，夏月荷香满堤（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-zhuying",
+          "label": "大洲竹影",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9088, 30.4372]],
+          "props": [
+            ["出典", "「竹杖芒鞋轻胜马」——竹是东坡的风骨"],
+            ["景观", "南部洲岛竹海，风过竹影婆娑（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-songfeng",
+          "label": "霜叶松风",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9142, 30.4538]],
+          "props": [
+            ["出典", "松风霜叶的秋意，《赤壁赋》「江上之清风」的余韵"],
+            ["景观", "东北岸松林，霜叶满地（方位示意）"]
+          ]
+        },
+        {
+          "id": "park-guiyan",
+          "label": "平湖归雁",
+          "type": "point",
+          "color": "#8fbf9a",
+          "role": "park",
+          "defaultEnabled": false,
+          "coordinates": [[114.9102, 30.4472]],
+          "props": [
+            ["出典", "呼应《卜算子》「缥缈孤鸿影」——孤鸿归雁，皆是不肯栖寒枝的魂"],
+            ["景观", "开阔湖面，秋冬候鸟栖息之地（方位示意）"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-route",
+      "label": "湖面与航线",
+      "hint": "遗爱湖 · 夜游环线",
+      "children": [
+        {
+          "id": "route-cruise",
+          "label": "游船环线（示意）",
+          "type": "boundary",
+          "color": "#e9b949",
+          "role": "scene",
+          "defaultEnabled": true,
+          "coordinates": [
+            [114.8998, 30.445],
+            [114.9014, 30.4458],
+            [114.9032, 30.4456],
+            [114.9042, 30.4448],
+            [114.9038, 30.4438],
+            [114.902, 30.4436],
+            [114.9002, 30.4436],
+            [114.8994, 30.4442]
+          ],
+          "props": [
+            ["航线", "从此东坡夜游航线（示意，集中绘制于纽宾凯·伍舍酒店前湖域）"],
+            ["全程", "约4公里 · 约40分钟"],
+            ["票价", "88元 · 国庆一票难求，运营延至深夜"]
+          ]
+        },
+        {
+          "id": "water-yiaihu",
+          "label": "遗爱湖（官方划界示意）",
+          "type": "polygon",
+          "color": "#47707c",
+          "role": "status",
+          "defaultEnabled": true,
+          "featureLabels": ["遗爱湖"],
+          "coordinates": [
+            [
+              [114.8885, 30.454],
+              [114.8955, 30.4595],
+              [114.905, 30.46],
+              [114.915, 30.458],
+              [114.921, 30.452],
+              [114.9195, 30.444],
+              [114.914, 30.436],
+              [114.9055, 30.431],
+              [114.896, 30.4297],
+              [114.888, 30.432],
+              [114.8855, 30.44],
+              [114.8865, 30.448]
+            ]
+          ],
+          "props": [
+            ["湖泊", "遗爱湖（依据官方划界示意绘制）"],
+            ["水面", "3.22平方公里，含西湖、东湖、菱角湖"],
+            ["得名", "苏轼《遗爱亭记》，纪念太守徐君猷"],
+            ["十二景", "遗爱清风、临皋春晓、东坡问稼、一蓑烟雨、琴岛望月等"]
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    { "from": "scene-huisong", "to": "fp-anguo", "note": "初到黄州，常往安国寺焚香默坐，从惊魂到自省" },
+    { "from": "scene-shazhou", "to": "fp-dinghui", "note": "《卜算子》正写于定慧院寓居时" },
+    { "from": "scene-chengtian", "to": "fp-chengtian", "note": "解衣欲睡，月色入户，遂至承天寺寻张怀民" },
+    { "from": "scene-chibi", "to": "fp-chibi", "note": "一词二赋的诞生地，就在长江边的赤壁矶" },
+    { "from": "scene-yanyu", "to": "fp-xueting", "note": "沙湖道中遇雨那年，他正在东坡种地" }
+  ],
+  "timeline": {
+    "allNote": "元丰三年（1080）春至七年（1084）夏，先生谪居黄州四年余",
+    "years": [
+      { "year": 1080, "reign": "元丰三年", "note": "二月初一抵黄州，寓居定慧院；五月迁居临皋亭" },
+      { "year": 1081, "reign": "元丰四年", "note": "始耕城东坡地，垦荒自营，作《东坡八首》" },
+      { "year": 1082, "reign": "元丰五年", "note": "筑雪堂自号东坡居士；两游赤壁一词二赋；沙湖道中遇雨；寒食写帖" },
+      { "year": 1083, "reign": "元丰六年", "note": "十月十二日夜，与张怀民步于承天寺中庭" },
+      { "year": 1084, "reign": "元丰七年", "note": "量移汝州，四月离黄——四载黄州，成就了苏东坡" }
+    ]
+  }
+}
